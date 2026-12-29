@@ -1,0 +1,7 @@
+# Contoh konfigurasi koneksi basis data MySQL (Laragon)
+# Salin file ini menjadi config/db.properties lalu sesuaikan kredensial lokal Anda.
+# JANGAN mengunggah file db.properties asli ke repositori GitHub.
+
+db.url=jdbc:mysql://localhost:3306/db_kedai_kopi?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Jakarta
+db.user=root
+db.password=

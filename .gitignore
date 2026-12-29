@@ -1,0 +1,20 @@
+# Folder build
+bin/
+dist/*.jar
+out/
+target/
+
+# File IDE
+.settings/
+.metadata/
+*.iml
+.idea/
+
+# Kredensial database asli (jangan di-commit)
+config/db.properties
+*.properties
+!config/db.properties.example
+
+# File sistem operasi
+.DS_Store
+Thumbs.db
